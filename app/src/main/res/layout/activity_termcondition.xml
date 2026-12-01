@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".Termcondition">
+
+    <Button
+        android:id="@+id/btnTgs"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#80643D"
+        android:fontFamily="@font/thambimedium"
+        android:shadowColor="#FFFFFF"
+        android:text="Get Started"
+        android:textSize="20sp"
+        app:icon="@drawable/arrow_forward"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.918" />
+
+    <ImageView
+        android:id="@+id/imageView14"
+        android:layout_width="361dp"
+        android:layout_height="389dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.486"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.498"
+        app:srcCompat="@drawable/termframe" />
+
+    <TextView
+        android:id="@+id/textView10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="1dp"
+        android:layout_marginBottom="568dp"
+        android:fontFamily="@font/paajiextrabold"
+        android:text="Terms and Conditions"
+        android:textColor="#4D423C"
+        android:textColorLink="#FFFFFF"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.327"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView8" />
+
+    <CheckBox
+        android:id="@+id/checkBox"
+        android:layout_width="314dp"
+        android:layout_height="40dp"
+        android:fontFamily="@font/paajisemibold"
+        android:text="I accept the Terms and Conditions"
+        android:textColor="#857468"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.391"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.826" />
+
+    <ImageView
+        android:id="@+id/imageView8"
+        android:layout_width="359dp"
+        android:layout_height="121dp"
+        android:layout_marginEnd="64dp"
+        android:layout_marginBottom="620dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/term_ellipse" />
+
+    <TextView
+        android:id="@+id/textView11"
+        android:layout_width="322dp"
+        android:layout_height="333dp"
+        android:layout_marginTop="28dp"
+        android:fontFamily="@font/baloothambi2"
+        android:text=" 1.1 Provision of Service (As-Is Basis) Users acknowledge and agree that the application and all its content are provided on an &quot;As-Is&quot; and &quot;As-Available&quot; basis. The company does not warrant that the application will be uninterrupted, timely, error-free, or free from viruses or other harmful components, though we will make our best efforts to maintain the system.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        1.2 Accuracy of Data and Content The company will endeavor to verify the accuracy of the information (such as breed information, health history, or prices). However, we do not guarantee the 100% completeness or accuracy of the displayed content. The information and advice regarding pet care or health provided in the app are for educational and introductory purposes only and cannot be used for medical diagnosis, treatment, or professional veterinary advice. The company shall not be liable for any damages arising from the use of such information as a substitute for medical consultation."
+        android:textColor="#857468"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView10"
+        app:layout_constraintVertical_bias="0.014" />
+
+    <ImageView
+        android:id="@+id/imageView12"
+        android:layout_width="42dp"
+        android:layout_height="46dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/textView10"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.166"
+        app:srcCompat="@drawable/pawcir" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

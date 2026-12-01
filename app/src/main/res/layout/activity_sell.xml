@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="82dp"
+        android:layout_height="67dp"
+        android:layout_margin="16dp"
+        android:padding="12dp"
+        android:src="@drawable/backicon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_navigation"
+        app:layout_constraintTop_toBottomOf="@+id/btnBack">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingBottom="40dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:orientation="horizontal">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/Cv_img1"
+                    android:layout_width="112dp"
+                    android:layout_height="112dp"
+                    android:layout_marginEnd="16dp"
+                    app:cardBackgroundColor="#E5E0DA"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="0dp">
+
+                    <ImageView
+                        android:id="@+id/img_show1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/uploadpics" />
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/Cv_img2"
+                    android:layout_width="112dp"
+                    android:layout_height="112dp"
+                    app:cardBackgroundColor="#E5E0DA"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="0dp">
+
+                    <ImageView
+                        android:id="@+id/img_show2"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerInside"
+                        android:src="@drawable/uploadpics" />
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:fontFamily="@font/thambimedium"
+                android:text="Name"
+                android:textColor="#917146"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/edt_Sellname"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/edtadd"
+                android:fontFamily="@font/baloothambi2"
+                android:hint="Text here..."
+                android:paddingHorizontal="16dp"
+                android:textColorHint="#B8966F"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/thambimedium"
+                android:text="Description"
+                android:textColor="#917146"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/edt_Selldes"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/edtadd"
+                android:fontFamily="@font/baloothambi2"
+                android:hint="Text here..."
+                android:paddingHorizontal="16dp"
+                android:textColorHint="#B8966F"
+                android:textSize="14sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/thambimedium"
+                    android:text="Gender"
+                    android:textColor="#917146"
+                    android:textSize="16sp" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:background="@drawable/edtadd"
+                    android:orientation="horizontal"
+                    android:padding="2dp">
+
+                    <TextView
+                        android:id="@+id/btnMale"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/genderselected"
+                        android:fontFamily="@font/baloothambi2"
+                        android:gravity="center"
+                        android:paddingHorizontal="20dp"
+                        android:text="✓ Male"
+                        android:textColor="#FFFFFF"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/btnFemale"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/unselectgender"
+                        android:fontFamily="@font/baloothambi2"
+                        android:gravity="center"
+                        android:paddingHorizontal="20dp"
+                        android:text="Female"
+                        android:textColor="#B8966F"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/thambimedium"
+                    android:text="Stock Status"
+                    android:textColor="#917146"
+                    android:textSize="16sp" />
+
+                <Spinner
+                    android:id="@+id/spinnerStatus"
+                    android:layout_width="129dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/edtadd"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="32dp"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/thambimedium"
+                    android:text="Born"
+                    android:textColor="#917146"
+                    android:textSize="16sp" />
+
+                <EditText
+                    android:id="@+id/edt_selldate"
+                    android:layout_width="45dp"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/edtadd"
+                    android:fontFamily="@font/baloothambi2"
+                    android:gravity="center"
+                    android:hint="DD"
+                    android:inputType="number"
+                    android:maxLength="2"
+                    android:textColorHint="#B8966F"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/edt_SellM"
+                    android:layout_width="45dp"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/edtadd"
+                    android:fontFamily="@font/baloothambi2"
+                    android:gravity="center"
+                    android:hint="MM"
+                    android:inputType="number"
+                    android:maxLength="2"
+                    android:textColorHint="#B8966F"
+                    android:textSize="14sp" />
+
+                <EditText
+                    android:id="@+id/edt_SellY"
+                    android:layout_width="65dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/edtadd"
+                    android:fontFamily="@font/baloothambi2"
+                    android:gravity="center"
+                    android:hint="YYYY"
+                    android:inputType="number"
+                    android:maxLength="4"
+                    android:textColorHint="#B8966F"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/thambimedium"
+                    android:text="Cattery Location"
+                    android:textColor="#917146"
+                    android:textSize="16sp" />
+
+                <EditText
+                    android:id="@+id/txt_Selllocation"
+                    android:layout_width="155dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/edtadd"
+                    android:fontFamily="@font/baloothambi2"
+                    android:gravity="center"
+                    android:hint="Enter Location"
+                    android:inputType="text"
+                    android:paddingHorizontal="16dp"
+                    android:textColor="#B8966F"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/thambimedium"
+                    android:text="Vaccination Status"
+                    android:textColor="#917146"
+                    android:textSize="16sp" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="end"
+                    android:orientation="vertical">
+
+                    <CheckBox
+                        android:id="@+id/vaccinecheck"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:button="@drawable/checkboxselector"
+                        android:fontFamily="@font/baloothambi2"
+                        android:paddingStart="8dp"
+                        android:text="Fully Vaccinated"
+                        android:textColor="#B8966F"
+                        android:textSize="14sp"
+                        app:buttonTint="@null" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:layout_marginEnd="4dp"
+                        android:fontFamily="@font/baloothambi2"
+                        android:text="Upload Details >"
+                        android:textColor="#CCB08F"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnAddCat"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginHorizontal="30dp"
+                android:layout_marginTop="36dp"
+                android:backgroundTint="#C1A382"
+                android:fontFamily="@font/thambimedium"
+                android:text="Add Cat"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                app:cornerRadius="25dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="4dp"
+        android:background="@drawable/menubar"
+        app:itemActiveIndicatorStyle="@style/CustomIndicator"
+        app:itemIconSize="28dp"
+        app:itemIconTint="#736757"
+        app:labelVisibilityMode="unlabeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:materialThemeOverlay="@style/BottomNavTheme"
+        app:menu="@menu/bottom_menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
